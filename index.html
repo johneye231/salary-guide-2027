@@ -1,0 +1,821 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Férias 2027: Como Calcular, Quanto Receber e Direitos CLT</title>
+
+<meta name="description" content="Aprenda como calcular férias em 2027, entenda o adicional de um terço, férias proporcionais, venda de férias e os direitos do trabalhador CLT.">
+
+<meta name="robots" content="index, follow">
+
+<style>
+:root {
+  --primary: #176b52;
+  --primary-dark: #104c3c;
+  --accent: #e9f5ef;
+  --text: #26332e;
+  --muted: #68756f;
+  --border: #e5ebe7;
+  --surface: #ffffff;
+  --background: #f7f9f7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  background: var(--background);
+  color: var(--text);
+  line-height: 1.8;
+}
+
+.article-container {
+  max-width: 1160px;
+  margin: 45px auto;
+  padding: 0 22px;
+}
+
+.article-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 270px;
+  gap: 35px;
+  align-items: start;
+}
+
+.article-content {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 42px;
+  min-width: 0;
+}
+
+.category {
+  display: inline-block;
+  background: var(--accent);
+  color: var(--primary);
+  padding: 5px 13px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+}
+
+h1 {
+  font-size: clamp(30px, 4vw, 43px);
+  line-height: 1.2;
+  letter-spacing: -1.3px;
+  margin: 19px 0;
+  color: #172820;
+}
+
+h2 {
+  font-size: 25px;
+  line-height: 1.35;
+  margin-top: 48px;
+  margin-bottom: 17px;
+  color: #183c2e;
+  letter-spacing: -.4px;
+}
+
+h3 {
+  font-size: 19px;
+  margin-top: 28px;
+  margin-bottom: 10px;
+  color: #244c3a;
+}
+
+p {
+  margin: 0 0 18px;
+}
+
+ul, ol {
+  padding-left: 24px;
+  margin-bottom: 22px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+a {
+  color: var(--primary);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.article-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+.intro {
+  font-size: 17px;
+  color: #47564e;
+  border-left: 4px solid var(--primary);
+  padding-left: 19px;
+  margin: 25px 0 30px;
+}
+
+.toc {
+  background: #f3f8f4;
+  border: 1px solid #e1ede4;
+  padding: 22px;
+  border-radius: 12px;
+  margin: 30px 0;
+}
+
+.toc h2 {
+  font-size: 18px;
+  margin: 0 0 12px;
+}
+
+.toc ol {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.toc li {
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+.toc a {
+  color: #365d48;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.toc a:hover {
+  text-decoration: underline;
+}
+
+.info-box {
+  background: #edf7f0;
+  border-left: 4px solid var(--primary);
+  border-radius: 8px;
+  padding: 20px;
+  margin: 25px 0;
+}
+
+.info-box strong {
+  color: var(--primary-dark);
+}
+
+.formula-card {
+  background: #f1f7f3;
+  border: 1px solid #dcebe0;
+  border-radius: 12px;
+  padding: 22px;
+  margin: 24px 0;
+  text-align: center;
+}
+
+.formula-card .formula {
+  display: block;
+  color: var(--primary-dark);
+  font-size: 19px;
+  font-weight: 750;
+  margin-top: 8px;
+}
+
+.example-card {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 22px;
+  margin: 22px 0;
+  background: #fff;
+}
+
+.example-card h3 {
+  margin-top: 0;
+}
+
+.calculation-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  border-bottom: 1px solid var(--border);
+  padding: 10px 0;
+}
+
+.calculation-row:last-child {
+  border-bottom: 0;
+}
+
+.calculation-row.total {
+  font-weight: 750;
+  color: var(--primary-dark);
+  font-size: 18px;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  margin: 25px 0;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 430px;
+  font-size: 14px;
+}
+
+th {
+  background: #edf5ef;
+  color: #244b37;
+  text-align: left;
+  padding: 15px;
+}
+
+td {
+  padding: 14px 15px;
+  border-top: 1px solid var(--border);
+}
+
+tr:nth-child(even) td {
+  background: #fafcfb;
+}
+
+.faq-item {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  margin: 12px 0;
+  background: #fff;
+  overflow: hidden;
+}
+
+.faq-item summary {
+  padding: 17px 20px;
+  cursor: pointer;
+  font-weight: 650;
+  color: #244b37;
+  list-style: none;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: "+";
+  float: right;
+  font-size: 21px;
+  color: var(--primary);
+}
+
+.faq-item[open] summary::after {
+  content: "−";
+}
+
+.faq-answer {
+  padding: 0 20px 18px;
+  color: #56645c;
+}
+
+.sidebar {
+  position: sticky;
+  top: 25px;
+}
+
+.sidebar-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  padding: 22px;
+}
+
+.sidebar-card h3 {
+  margin: 0 0 15px;
+  font-size: 17px;
+}
+
+.sidebar-card a {
+  display: block;
+  font-size: 13px;
+  padding: 7px 0;
+  color: #52675a;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.sidebar-card a:hover {
+  color: var(--primary);
+}
+
+.disclaimer {
+  background: #f5f7f5;
+  padding: 20px;
+  border-radius: 10px;
+  font-size: 13px;
+  color: #68756f;
+  margin-top: 35px;
+}
+
+.article-footer {
+  border-top: 1px solid var(--border);
+  margin-top: 40px;
+  padding-top: 20px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+@media (max-width: 850px) {
+  .article-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    position: static;
+    order: -1;
+  }
+
+  .sidebar-card {
+    padding: 17px;
+  }
+
+  .sidebar-card a {
+    display: inline-block;
+    margin-right: 12px;
+  }
+}
+
+@media (max-width: 600px) {
+  .article-container {
+    padding: 0 12px;
+    margin: 18px auto;
+  }
+
+  .article-content {
+    padding: 23px 17px;
+  }
+
+  h1 {
+    font-size: 29px;
+  }
+
+  h2 {
+    font-size: 22px;
+    margin-top: 36px;
+  }
+
+  .intro {
+    font-size: 15px;
+  }
+
+  .article-meta {
+    gap: 8px;
+  }
+
+  .formula-card .formula {
+    font-size: 16px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<main class="article-container">
+
+<div class="article-layout">
+
+<article class="article-content">
+
+<span class="category">Direitos Trabalhistas · 2027</span>
+
+<h1>Férias 2027: Como Calcular, Quanto Receber e Quais São Seus Direitos?</h1>
+
+<div class="article-meta">
+  <span>Guia trabalhista</span>
+  <span>•</span>
+  <span>Atualizado para 2027</span>
+  <span>•</span>
+  <span>Leitura informativa</span>
+</div>
+
+<div class="intro">
+  As férias são um dos direitos mais importantes dos trabalhadores brasileiros contratados pelo regime CLT. Além de proporcionar um período de descanso, elas garantem uma remuneração adicional que pode ajudar no planejamento financeiro e na organização das despesas pessoais.
+</div>
+
+<p>Mesmo sendo um benefício conhecido, muitas pessoas ainda têm dúvidas sobre o cálculo das férias, o adicional de um terço, a possibilidade de vender alguns dias e o prazo em que a empresa deve realizar o pagamento.</p>
+
+<p>Em 2027, os trabalhadores continuarão precisando observar as regras da Consolidação das Leis do Trabalho (CLT) e da Constituição Federal para entender seus direitos. Conhecer essas regras é importante para conferir o demonstrativo de pagamento e identificar possíveis diferenças nos valores recebidos.</p>
+
+<p>Neste guia, você vai aprender como calcular as férias, entender o que acontece quando existem faltas injustificadas, descobrir como funciona o abono pecuniário e conhecer os principais descontos que podem aparecer na remuneração.</p>
+
+<nav class="toc" aria-label="Índice do artigo">
+<h2>Neste artigo</h2>
+<ol>
+<li><a href="#direito">O Que São Férias Trabalhistas?</a></li>
+<li><a href="#quem-tem">Quem Tem Direito às Férias?</a></li>
+<li><a href="#periodos">Período Aquisitivo e Concessivo</a></li>
+<li><a href="#dias">Quantos Dias de Férias?</a></li>
+<li><a href="#calculo">Como Calcular as Férias</a></li>
+<li><a href="#proporcionais">Férias Proporcionais</a></li>
+<li><a href="#terco">Adicional de Um Terço</a></li>
+<li><a href="#vender">Venda de Férias</a></li>
+<li><a href="#parcelamento">Parcelamento das Férias</a></li>
+<li><a href="#pagamento">Prazo de Pagamento</a></li>
+<li><a href="#descontos">Descontos nas Férias</a></li>
+<li><a href="#atraso">Férias Fora do Prazo</a></li>
+<li><a href="#planejamento">Planejamento Financeiro</a></li>
+<li><a href="#faq">Perguntas Frequentes</a></li>
+</ol>
+</nav>
+
+<h2 id="direito">O Que São Férias Trabalhistas?</h2>
+
+<p>As férias trabalhistas representam um período de descanso remunerado garantido aos empregados que atendem aos requisitos estabelecidos pela legislação brasileira.</p>
+
+<p>De acordo com o artigo 129 da CLT, todo empregado tem direito anualmente a um período de férias sem prejuízo da remuneração.</p>
+
+<p>Além disso, a Constituição Federal estabelece que o pagamento das férias deve incluir pelo menos um terço a mais do que o salário normal do trabalhador.</p>
+
+<p>Isso significa que, além de receber a remuneração correspondente ao período de descanso, o empregado também tem direito ao adicional constitucional de férias.</p>
+
+<p>O objetivo desse benefício é permitir que o trabalhador tenha um período de recuperação física e mental sem perder sua remuneração habitual.</p>
+
+<h2 id="quem-tem">Quem Tem Direito às Férias em 2027?</h2>
+
+<p>Os trabalhadores contratados pelo regime CLT possuem direito às férias anuais, desde que cumpram os requisitos legais.</p>
+
+<ul>
+<li>Trabalhadores contratados por empresas privadas.</li>
+<li>Empregados domésticos com vínculo formal.</li>
+<li>Trabalhadores rurais contratados conforme a legislação trabalhista.</li>
+<li>Trabalhadores de diferentes setores com contrato regido pela CLT.</li>
+</ul>
+
+<p>O direito também depende do período trabalhado e de determinadas situações que podem afetar a aquisição das férias.</p>
+
+<p>Profissionais autônomos e prestadores de serviços sem vínculo empregatício não recebem automaticamente esse benefício como obrigação trabalhista.</p>
+
+<p>Já servidores públicos podem ter regras próprias, conforme o regime jurídico ao qual estão vinculados.</p>
+
+<h2 id="periodos">Como Funciona o Período Aquisitivo e Concessivo?</h2>
+
+<p>Para entender quando o trabalhador pode tirar férias, é necessário conhecer dois conceitos importantes: período aquisitivo e período concessivo.</p>
+
+<h3>Período Aquisitivo</h3>
+
+<p>O período aquisitivo corresponde aos primeiros 12 meses de vigência do contrato de trabalho necessários para adquirir o direito às férias.</p>
+
+<p>Por exemplo, imagine uma pessoa que começou a trabalhar em 10 de março de 2026.</p>
+
+<p>Em condições normais, ela completará seu primeiro período aquisitivo em 9 de março de 2027.</p>
+
+<p>Depois disso, terá adquirido o direito às férias referentes àquele período.</p>
+
+<h3>Período Concessivo</h3>
+
+<p>Após a aquisição do direito, a empresa possui os 12 meses seguintes para conceder as férias ao empregado.</p>
+
+<p>No exemplo anterior, o período concessivo começa após a conclusão do primeiro período aquisitivo.</p>
+
+<p>A empresa deve organizar a programação das férias dentro desse prazo, respeitando as disposições legais.</p>
+
+<p>Se as férias forem concedidas depois do período concessivo, a CLT prevê o pagamento em dobro da respectiva remuneração.</p>
+
+<h2 id="dias">Quantos Dias de Férias o Trabalhador Pode Tirar?</h2>
+
+<p>A quantidade de dias de férias depende principalmente do número de faltas injustificadas durante o período aquisitivo.</p>
+
+<p>Conforme o artigo 130 da CLT, a duração pode ser organizada da seguinte maneira:</p>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Faltas injustificadas</th>
+<th>Dias de férias</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Até 5 faltas</td><td>30 dias</td></tr>
+<tr><td>De 6 a 14 faltas</td><td>24 dias</td></tr>
+<tr><td>De 15 a 23 faltas</td><td>18 dias</td></tr>
+<tr><td>De 24 a 32 faltas</td><td>12 dias</td></tr>
+<tr><td>Mais de 32 faltas</td><td>Pode perder o direito</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>É importante destacar que nem toda ausência deve ser considerada uma falta injustificada. Existem situações previstas na legislação em que o empregado pode se ausentar sem perder dias de férias.</p>
+
+<h2 id="calculo">Como Calcular as Férias em 2027?</h2>
+
+<p>O cálculo das férias para trabalhadores com salário fixo é relativamente simples.</p>
+
+<p>A remuneração correspondente ao período de descanso recebe o adicional constitucional de um terço.</p>
+
+<div class="formula-card">
+<strong>Fórmula básica de cálculo</strong>
+<span class="formula">Férias brutas = Salário + (Salário ÷ 3)</span>
+</div>
+
+<p>Vamos considerar um trabalhador que recebe R$ 3.000 por mês e possui direito a 30 dias de férias.</p>
+
+<div class="example-card">
+<h3>Exemplo prático de cálculo</h3>
+<div class="calculation-row">
+<span>Salário mensal</span>
+<strong>R$ 3.000,00</strong>
+</div>
+<div class="calculation-row">
+<span>Adicional de 1/3</span>
+<strong>R$ 1.000,00</strong>
+</div>
+<div class="calculation-row total">
+<span>Total bruto</span>
+<strong>R$ 4.000,00</strong>
+</div>
+</div>
+
+<p>Primeiro, calculamos o adicional constitucional:</p>
+
+<p><strong>R$ 3.000 ÷ 3 = R$ 1.000.</strong></p>
+
+<p>Depois, somamos o adicional ao salário:</p>
+
+<p><strong>R$ 3.000 + R$ 1.000 = R$ 4.000.</strong></p>
+
+<p>Nesse exemplo, o valor bruto das férias será de R$ 4.000.</p>
+
+<p>Entretanto, esse valor não representa necessariamente o dinheiro líquido que será recebido. A remuneração pode sofrer os descontos legais aplicáveis, como contribuições previdenciárias e imposto de renda, conforme as regras vigentes.</p>
+
+<h3>Exemplo de Cálculo para Diferentes Salários</h3>
+
+<p>Veja alguns exemplos simplificados considerando 30 dias de férias e remuneração fixa:</p>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Salário mensal</th>
+<th>Adicional de 1/3</th>
+<th>Total bruto</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>R$ 2.000</td><td>R$ 666,67</td><td>R$ 2.666,67</td></tr>
+<tr><td>R$ 2.500</td><td>R$ 833,33</td><td>R$ 3.333,33</td></tr>
+<tr><td>R$ 3.000</td><td>R$ 1.000</td><td>R$ 4.000</td></tr>
+<tr><td>R$ 3.500</td><td>R$ 1.166,67</td><td>R$ 4.666,67</td></tr>
+<tr><td>R$ 4.000</td><td>R$ 1.333,33</td><td>R$ 5.333,33</td></tr>
+<tr><td>R$ 5.000</td><td>R$ 1.666,67</td><td>R$ 6.666,67</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Os valores apresentados são brutos e não incluem descontos ou outras particularidades da folha de pagamento.</p>
+
+<h2 id="proporcionais">Como Calcular Férias Proporcionais?</h2>
+
+<p>As férias proporcionais podem ser devidas em situações de encerramento do contrato de trabalho ou em outras hipóteses previstas na legislação.</p>
+
+<p>O cálculo considera a quantidade de meses computáveis no período aquisitivo.</p>
+
+<div class="formula-card">
+<strong>Fórmula de férias proporcionais</strong>
+<span class="formula">Salário ÷ 12 × Meses considerados</span>
+</div>
+
+<p>Depois, deve ser acrescentado o adicional constitucional de um terço.</p>
+
+<p>Imagine um trabalhador com salário de R$ 2.400 que possui direito a oito meses de férias proporcionais.</p>
+
+<div class="example-card">
+<h3>Exemplo de férias proporcionais</h3>
+<div class="calculation-row">
+<span>Salário mensal</span>
+<strong>R$ 2.400,00</strong>
+</div>
+<div class="calculation-row">
+<span>Valor proporcional (8/12)</span>
+<strong>R$ 1.600,00</strong>
+</div>
+<div class="calculation-row">
+<span>Adicional de 1/3</span>
+<strong>R$ 533,33</strong>
+</div>
+<div class="calculation-row total">
+<span>Total bruto</span>
+<strong>R$ 2.133,33</strong>
+</div>
+</div>
+
+<p>O resultado efetivo depende da modalidade de desligamento, do histórico do contrato e das regras trabalhistas correspondentes.</p>
+
+<h2 id="terco">O Que É o Adicional de Um Terço das Férias?</h2>
+
+<p>O adicional de um terço é um direito garantido pelo artigo 7º, inciso XVII, da Constituição Federal.</p>
+
+<p>Ele corresponde a pelo menos um terço da remuneração normal do trabalhador e deve ser acrescentado ao pagamento das férias.</p>
+
+<p>Por exemplo, se o empregado recebe R$ 3.600 mensais e possui direito a 30 dias de férias, o adicional será de R$ 1.200.</p>
+
+<p>Assim, a remuneração bruta correspondente ao período será de R$ 4.800.</p>
+
+<p>Esse valor adicional não deve ser confundido com o décimo terceiro salário. Embora os dois sejam direitos trabalhistas, possuem finalidades e regras de cálculo diferentes.</p>
+
+<h2 id="vender">É Possível Vender Parte das Férias?</h2>
+
+<p>Sim. A legislação permite que o trabalhador converta um terço do período de férias em dinheiro.</p>
+
+<p>Essa possibilidade é conhecida como abono pecuniário ou venda de férias.</p>
+
+<p>Para quem possui direito a 30 dias de descanso, a conversão pode corresponder a até 10 dias.</p>
+
+<p>Na prática, o trabalhador descansa 20 dias e recebe o pagamento correspondente aos 10 dias convertidos em abono.</p>
+
+<p>O pedido deve ser realizado até 15 dias antes do término do período aquisitivo, conforme o artigo 143 da CLT.</p>
+
+<p>Essa conversão é um direito do empregado, observados os requisitos e prazos legais.</p>
+
+<h2 id="parcelamento">Como Funciona o Parcelamento das Férias?</h2>
+
+<p>As férias podem ser divididas em até três períodos, desde que exista concordância do empregado.</p>
+
+<p>Essa possibilidade foi estabelecida pela Reforma Trabalhista e permite maior flexibilidade na organização do descanso.</p>
+
+<ul>
+<li>Um dos períodos deve ter pelo menos 14 dias corridos.</li>
+<li>Os outros períodos não podem ter menos de 5 dias corridos cada.</li>
+<li>O parcelamento depende da concordância do trabalhador.</li>
+</ul>
+
+<p>Por exemplo, um funcionário que possui 30 dias de férias pode dividir o período em 15, 10 e 5 dias.</p>
+
+<p>Essa organização pode ajudar trabalhadores que não conseguem ficar afastados durante um mês inteiro.</p>
+
+<h2 id="pagamento">Quando a Empresa Deve Pagar as Férias?</h2>
+
+<p>O pagamento da remuneração das férias deve ser realizado até dois dias antes do início do período de descanso.</p>
+
+<p>Essa obrigação está estabelecida no artigo 145 da CLT.</p>
+
+<p>Por exemplo, se o trabalhador vai iniciar suas férias em 10 de janeiro de 2027, o pagamento deve ocorrer até dois dias antes dessa data.</p>
+
+<p>O demonstrativo deve apresentar os valores correspondentes à remuneração de férias e ao adicional constitucional, além dos descontos aplicáveis.</p>
+
+<p>Também é importante lembrar que a empresa deve comunicar formalmente a concessão das férias com antecedência mínima de 30 dias, conforme o artigo 135 da CLT.</p>
+
+<h2 id="descontos">Quais Descontos Podem Aparecer no Pagamento das Férias?</h2>
+
+<p>O valor bruto das férias nem sempre corresponde ao valor depositado na conta bancária.</p>
+
+<h3>INSS</h3>
+<p>A contribuição previdenciária pode incidir sobre a remuneração de férias gozadas, conforme as regras aplicáveis.</p>
+
+<h3>Imposto de Renda</h3>
+<p>O Imposto de Renda Retido na Fonte também pode ser aplicado quando existe incidência tributária. O cálculo depende da base tributável, das deduções permitidas e das regras fiscais vigentes.</p>
+
+<h3>Pensão Alimentícia</h3>
+<p>Quando existe determinação judicial ou obrigação legal correspondente, pode haver desconto de pensão alimentícia.</p>
+
+<h2 id="atraso">O Que Acontece Quando a Empresa Não Concede as Férias no Prazo?</h2>
+
+<p>A legislação estabelece um período específico para a empresa conceder as férias depois que o trabalhador completa o período aquisitivo.</p>
+
+<p>Quando a empresa ultrapassa o período concessivo sem conceder as férias, a CLT determina o pagamento em dobro da respectiva remuneração.</p>
+
+<p>Essa regra está prevista no artigo 137.</p>
+
+<p>Por isso, é importante acompanhar as datas de aquisição e concessão das férias.</p>
+
+<h2 id="planejamento">Como Organizar Seu Orçamento Antes de Sair de Férias?</h2>
+
+<p>O pagamento das férias pode representar uma entrada maior de dinheiro em determinado mês, mas isso não significa necessariamente que o trabalhador terá uma renda adicional permanente.</p>
+
+<p>Algumas medidas podem ajudar:</p>
+
+<ul>
+<li><strong>Organize as contas:</strong> Liste as despesas fixas e compromissos financeiros que precisam ser pagos durante o período de férias.</li>
+<li><strong>Reserve dinheiro para a viagem:</strong> Estabeleça um limite de gastos antes de realizar reservas e compras.</li>
+<li><strong>Evite comprometer toda a remuneração:</strong> Procure separar uma parte para despesas futuras e imprevistos.</li>
+<li><strong>Confira os descontos:</strong> Verifique o valor líquido recebido e compare com o demonstrativo de pagamento.</li>
+</ul>
+
+<h2>Como Saber Quanto Dinheiro Sobra Depois dos Descontos?</h2>
+
+<p>Conhecer o valor bruto das férias é apenas uma parte do planejamento financeiro. Também é importante compreender quanto dinheiro permanece disponível depois dos descontos realizados na folha de pagamento.</p>
+
+<p>O INSS, o IRRF, os benefícios e outros compromissos podem alterar o valor que efetivamente chega à conta bancária.</p>
+
+<p>Uma maneira prática de acompanhar esses valores é utilizar uma ferramenta de cálculo online.</p>
+
+<p>Com uma <a href="https://calculadorasalarioliquido.online/">simulação da remuneração CLT</a>, o trabalhador consegue informar seu salário bruto, dependentes e outros descontos para obter uma estimativa do salário líquido mensal.</p>
+
+<p>A simulação pode ajudar a comparar a remuneração habitual com os valores recebidos durante períodos de férias e organizar melhor as despesas pessoais.</p>
+
+<p>É importante lembrar que o cálculo do salário mensal e o cálculo específico das férias possuem regras próprias. Portanto, a ferramenta deve ser utilizada de acordo com as informações que oferece, sem substituir o demonstrativo oficial da empresa.</p>
+
+<h2 id="faq">Perguntas Frequentes Sobre Férias em 2027</h2>
+
+<details class="faq-item">
+<summary>Quem trabalha há menos de um ano tem direito a férias?</summary>
+<div class="faq-answer">
+<p>Durante o contrato, o direito integral normalmente é adquirido após completar o período aquisitivo de 12 meses. Entretanto, podem existir situações de pagamento proporcional, especialmente no encerramento do contrato, conforme as regras aplicáveis.</p>
+</div>
+</details>
+
+<details class="faq-item">
+<summary>Quem tem cinco faltas perde o direito aos 30 dias?</summary>
+<div class="faq-answer">
+<p>Não. A legislação permite até cinco faltas injustificadas durante o período aquisitivo sem reduzir o período de férias.</p>
+</div>
+</details>
+
+<details class="faq-item">
+<summary>A empresa pode obrigar o trabalhador a vender férias?</summary>
+<div class="faq-answer">
+<p>Não. A conversão de até um terço das férias em abono pecuniário é uma faculdade do empregado, observados os requisitos e o prazo legal.</p>
+</div>
+</details>
+
+<details class="faq-item">
+<summary>O adicional de um terço é obrigatório?</summary>
+<div class="faq-answer">
+<p>Sim. O adicional constitucional de pelo menos um terço é um direito garantido aos trabalhadores que possuem direito à remuneração de férias.</p>
+</div>
+</details>
+
+<details class="faq-item">
+<summary>O pagamento das férias inclui o décimo terceiro?</summary>
+<div class="faq-answer">
+<p>Não. São pagamentos diferentes, com regras próprias. O décimo terceiro é uma gratificação anual, enquanto as férias correspondem ao período de descanso remunerado acrescido do adicional constitucional.</p>
+</div>
+</details>
+
+<details class="faq-item">
+<summary>As férias podem começar em um domingo ou feriado?</summary>
+<div class="faq-answer">
+<p>O início das férias não pode ocorrer nos dois dias que antecedem feriado ou dia de repouso semanal remunerado. A programação deve respeitar o artigo 134 da CLT.</p>
+</div>
+</details>
+
+<h2>Conclusão</h2>
+
+<p>Conhecer as regras das férias trabalhistas é essencial para qualquer pessoa que trabalha com carteira assinada no Brasil.</p>
+
+<p>Em 2027, entender o período aquisitivo, o prazo concessivo, o adicional constitucional de um terço e as possibilidades de parcelamento permite acompanhar melhor os direitos e os valores recebidos.</p>
+
+<p>Também é importante conferir os descontos apresentados no demonstrativo e verificar se a empresa realizou o pagamento dentro do prazo legal.</p>
+
+<p>Com informações corretas e planejamento financeiro, o trabalhador consegue organizar suas despesas e aproveitar o período de descanso com mais tranquilidade.</p>
+
+<div class="disclaimer">
+<strong>Nota:</strong> Este conteúdo tem finalidade informativa e considera as regras gerais da legislação trabalhista brasileira. Valores líquidos, descontos e situações específicas devem ser avaliados conforme a legislação vigente e as características de cada contrato de trabalho.
+</div>
+
+<div class="article-footer">
+  Conteúdo informativo sobre férias, remuneração e direitos trabalhistas no Brasil.
+</div>
+
+</article>
+
+<aside class="sidebar">
+
+<div class="sidebar-card">
+<h3>Neste artigo</h3>
+<a href="#direito">O que são férias?</a>
+<a href="#quem-tem">Quem tem direito?</a>
+<a href="#periodos">Períodos de férias</a>
+<a href="#calculo">Como calcular?</a>
+<a href="#proporcionais">Férias proporcionais</a>
+<a href="#terco">Adicional de 1/3</a>
+<a href="#vender">Venda de férias</a>
+<a href="#parcelamento">Parcelamento</a>
+<a href="#pagamento">Prazo de pagamento</a>
+<a href="#descontos">Descontos</a>
+<a href="#faq">Perguntas frequentes</a>
+</div>
+
+</aside>
+
+</div>
+</main>
+
+</body>
+</html>
